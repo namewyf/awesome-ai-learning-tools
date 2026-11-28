@@ -128,6 +128,8 @@ Hands-on learning environments and simulators that provide interactive experienc
 - [Replit](https://replit.com/) 🛠️ 🟢 🎯 💵 🌐 - Online coding environment with AI assistance and collaborative features
 - [Labster](https://www.labster.com/) 🛠️ 🟡 🎯 💎 🌐 - Virtual science laboratories with AI-driven feedback and adaptive experimentation pathways
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Replay animated whiteboard lessons and inspect model-generated teaching boards; generating new lessons requires API keys.
 ### 💻 <a name="development-environments-"></a>Development Environments
 
 AI-powered coding platforms, IDEs, and development tools that provide intelligent code suggestions, debugging assistance, and learning support.
