@@ -104,6 +104,7 @@ Structured online learning platforms that use AI to provide personalized courses
 - [Coursera](https://www.coursera.org/) 🎓 🟢 🎥 💵 🌐 - AI-powered course recommendations and personalized learning paths with university-level content
 - [Khan Academy](https://www.khanacademy.org/) 🎓 🟢 🎥 💰 🌐 📱 - Adaptive learning system with personalized practice exercises and instant feedback
 - [Duolingo](https://www.duolingo.com/) 🎓 🟢 🎯 💵 🌐 📱 - AI-driven language learning with personalized lessons and spaced repetition
+- [JLPT Read](https://jlptread.com/) 🎓 🟢 📖 👂 💵 🌐 📱 - Graded Japanese reading platform (JLPT N5–N1) with spoken audio, morphological furigana, inline dictionary lookups, KanjiVG stroke animations, and free printable PDF worksheets
 - [edX](https://www.edx.org/) 🎓 🟡 🎥 💵 🌐 - Microlearning courses with AI-enhanced content recommendations and learning analytics
 - [Docebo](https://www.docebo.com/) 🎓 🟡 🎥 💎 🌐 - AI-powered learning platform with content recommendations, skill gap analysis, and personalized learning paths
 - [Sana Labs](https://www.sanalabs.com/) 🎓 🟡 💬 💎 🌐 - AI learning platform that personalizes educational content and adapts to individual learning patterns
