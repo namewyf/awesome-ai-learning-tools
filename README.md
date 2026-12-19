@@ -189,6 +189,7 @@ AI-enhanced educational games and platforms that make learning engaging through 
 
 AI-powered assessment and evaluation platforms that provide intelligent testing, skill measurement, and learning analytics.
 
+- [AI Code Detector](https://ai-code-detector.com/for-teachers) 📊 🟢 🎯 💵 🌐 - AI detection tool that scores student code submissions file-by-file, with batch ZIP upload and exportable PDF/CSV reports for teachers
 - [Gradescope](https://www.gradescope.com/) 📊 🟡 📖 💵 🌐 - AI-assisted grading platform that provides detailed feedback and analytics
 - [Course Hero](https://www.coursehero.com/) 📊 🟢 📖 💵 🌐 📱 - AI-powered study platform with course-specific resources, practice problems, and tutoring
 - [TurboLearn AI](https://www.turbolearn.ai/) 📊 🟢 📖 💵 🌐 - AI tool that generates summaries, flashcards, and study materials from any content
