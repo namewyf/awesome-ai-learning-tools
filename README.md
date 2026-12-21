@@ -168,6 +168,7 @@ Specialized AI assistants and chatbots designed for learning, tutoring, and educ
 - [ChatGPT](https://chat.openai.com/) 🤖 🟢 💬 💵 🌐 📱 - Versatile AI assistant for learning, problem-solving, and knowledge exploration across all subjects
 - [Claude](https://claude.ai/) 🤖 🟡 💬 💵 🌐 📱 - AI assistant for detailed explanations, analysis, and comprehensive learning support
 - [Google Gemini](https://gemini.google.com/) 🤖 🟢 💬 💰 🌐 📱 - Google's AI assistant with multimodal capabilities for learning and creative tasks
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) 🤖 🟡 📖 🌐 - Source-grounded tutor skill and self-hosted study paths with permission-gated actions; own-material generation requires API keys.
 - [Perplexity AI](https://www.perplexity.ai/) 🤖 🟡 💬 💵 🌐 📱 - AI-powered search and answer engine with cited sources for research learning
 - [Tutor AI](https://www.tutorai.me/) 🤖 🟢 💬 💰 🌐 - Personalized AI tutor that creates customized learning experiences on any topic
 - [Elicit](https://elicit.org/) 🤖 🟡 📖 💵 🌐 - AI research assistant that helps find relevant papers and answer research questions
